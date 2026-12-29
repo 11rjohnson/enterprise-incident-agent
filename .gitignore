@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+
+# Environment & Secrets (never commit)
+.env
+.env.local
+*.pem
+*.key
+*service-account*.json
+credentials.json
+
+# Local DB & IDE
+*.db
+*.sqlite3
+.vscode/
+.idea/
+.DS_Store
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.tfvars
